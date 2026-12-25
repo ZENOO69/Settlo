@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="SETTLO Monochrome Mark">
+  <path d="M32 4L55 18.2C57.6 19.8 59 22.6 59 26C59 40.5 42.6 53.8 33.9 60.1C32.8 60.9 31.2 60.9 30.1 60.1C21.4 53.8 5 40.5 5 26C5 22.6 6.4 19.8 9 18.2L32 4Z" fill="#191919"/>
+  <path d="M41.2 21.4C39.8 18.2 36.1 16.5 31.3 16.5C25.1 16.5 20.6 19.9 20.6 24.9C20.6 29.7 24.6 31.8 31.3 33.2C38 34.6 42 36.5 42 41.2C42 46.4 37.2 49.9 30.6 49.9C25.4 49.9 21.5 47.9 19.8 44.7" fill="none" stroke="#FFFFFF" stroke-width="6.8" stroke-linecap="round"/>
+  <path d="M24.4 52.8C27.4 55.4 36.6 55.4 39.6 52.8" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" opacity="0.75"/>
+</svg>

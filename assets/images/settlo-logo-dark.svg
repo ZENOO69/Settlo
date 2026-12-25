@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 248 64" width="248" height="64" role="img" aria-labelledby="settlo-logo-dark-title">
+  <title id="settlo-logo-dark-title">SETTLO — New City. Feels Like Home.</title>
+  <g transform="translate(4, 4)">
+    <path d="M28 2L50 15.5C52.4 17 53.5 19.6 53.5 22.8C53.5 36.2 38.2 48.8 29.8 54.8C28.7 55.6 27.3 55.6 26.2 54.8C17.8 48.8 2.5 36.2 2.5 22.8C2.5 19.6 3.6 17 6 15.5L28 2Z" fill="#FFF8F0"/>
+    <path d="M11 18.2L28 7.8L45 18.2" fill="none" stroke="#174C3C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.22"/>
+    <path d="M36.5 18.5C35.2 15.5 31.8 14 27.4 14C21.6 14 17.5 17.2 17.5 21.8C17.5 26.2 21.2 28.2 27.4 29.5C33.6 30.8 37.2 32.5 37.2 36.8C37.2 41.6 32.8 44.8 26.8 44.8C22 44.8 18.4 43 16.8 40" fill="none" stroke="#F45D32" stroke-width="6.4" stroke-linecap="round"/>
+    <path d="M21 47.6C23.6 50 32.4 50 35 47.6" fill="none" stroke="#174C3C" stroke-width="2.6" stroke-linecap="round"/>
+    <circle cx="38.2" cy="17.2" r="2.6" fill="#FFD76A"/>
+  </g>
+  <text x="68" y="39" font-family="'Bricolage Grotesque', 'DM Sans', ui-rounded, system-ui, sans-serif" font-size="31" font-weight="800" letter-spacing="-0.03em" fill="#FFF8F0">SETTL<tspan fill="#F45D32">O</tspan></text>
+  <text x="69" y="53" font-family="'DM Sans', system-ui, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.14em" fill="#FFD76A">NEW CITY. FEELS LIKE HOME.</text>
+</svg>

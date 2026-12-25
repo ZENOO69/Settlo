@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.local
+data/
+private_uploads/
+public/uploads/
+public/vendor/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+.DS_Store
+Thumbs.db
+npm-debug.log*
